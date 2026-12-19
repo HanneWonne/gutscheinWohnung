@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9e1">
+  <meta name="description" content="Ein kleines Geschenk für unser gemeinsames Zuhause.">
+  <title>Ein Stück Zuhause</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap');
+
+    :root {
+      --paper: #eee9e1;
+      --ink: #39362f;
+      --muted: #81796e;
+      --line: #d8d0c4;
+      --accent: #9a8064;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      font-weight: 300;
+    }
+
+    .page {
+      width: min(100% - 34px, 1120px);
+      margin: 0 auto;
+      padding: 28px 0 42px;
+    }
+
+    header {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 5px 2px 22px;
+      border-bottom: 1px solid var(--line);
+      letter-spacing: .16em;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .edition { text-align: right; }
+
+    main { padding-top: 34px; }
+
+    .intro {
+      text-align: center;
+      padding: 8px 0 25px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      font-size: 10px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(38px, 7vw, 72px);
+      line-height: 1.04;
+      letter-spacing: -.035em;
+      margin: 15px 0 12px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      letter-spacing: .025em;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .hero img {
+      display: block;
+      width: 40%;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr minmax(230px, .75fr) 1fr;
+      gap: 22px;
+      align-items: center;
+      padding: 34px 3px 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .side-note {
+      font-size: 11px;
+      line-height: 1.8;
+      color: var(--muted);
+      letter-spacing: .04em;
+    }
+
+    .side-note.right { text-align: right; }
+    .voucher { text-align: center; }
+
+    .voucher-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .2em;
+      color: var(--muted);
+    }
+
+    .amount {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 48px;
+      font-weight: 400;
+      margin: 7px 0 2px;
+      letter-spacing: -.03em;
+    }
+
+    .message {
+      text-align: center;
+      padding: 0 0 4px;
+    }
+
+    .message h2 {
+      font: 400 27px "Playfair Display", Georgia, serif;
+      margin: 27px 0 9px;
+    }
+
+    .message p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    @media (max-width: 650px) {
+      .page {
+        width: min(100% - 24px, 1120px);
+        padding-top: 18px;
+      }
+
+      header { padding-bottom: 16px; }
+      main { padding-top: 25px; }
+
+      .hero img {
+        width: 92%;
+        max-width: 420px;
+        height: auto;
+      }
+
+      .details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 25px 0;
+      }
+
+      .side-note,
+      .side-note.right { text-align: center; }
+
+      .side-note.right { display: none; }
+      .amount { font-size: 44px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="edition">A GIFT FOR OUR HOME&nbsp; · &nbsp;NO. 001</div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow">Ein Geschenk zu Weihnachten</div>
+        <h1>Ein Stück Zuhause.</h1>
+        <div class="subtitle">Für all die kleinen Dinge, die einen Ort zu unserem Zuhause machen.</div>
+      </section>
+
+      <div class="hero">
+        <img src="wohnung.png" alt="Visualisierung unseres zukünftigen Zuhauses im Organic-Modern-Stil">
+      </div>
+
+      <section class="details" aria-label="Geschenkgutschein">
+        <div class="side-note">
+          FÜR UNSER GEMEINSAMES ZUHAUSE<br>
+          EIN KLEINES GESCHENK
+        </div>
+
+        <div class="voucher">
+          <div class="voucher-label">Dein persönliches Wohnbudget</div>
+          <div class="amount">50,00 €</div>
+        </div>
+
+        <div class="side-note right">
+          FREI AUSWÄHLBAR<br>
+          OHNE LADENBINDUNG
+        </div>
+      </section>
+
+      <section class="message">
+        <h2>Für etwas, das dir gefällt.</h2>
+        <p>
+          Such dir etwas Schönes für unser neues Zuhause aus – ganz egal, ob
+          Dekoration, ein besonderes Wohnaccessoire oder etwas, das du schon
+          lange im Auge hast. Sag mir einfach, wofür du das Budget verwenden
+          möchtest. Wir finden gemeinsam den richtigen Platz dafür.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
